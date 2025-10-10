@@ -22,4 +22,3 @@ function showAlertYesNo(){
             alert("Operation canceled.");
         }
     }
-
